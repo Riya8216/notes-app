@@ -36,6 +36,7 @@ function App() {
 
 
   function handleEdit(index) {
+    
     setNote(notesList[index]);
     setEditIndex(index);
   }
